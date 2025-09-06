@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Tomato Soup",
+        "ingredients": ["tomato", "onion", "garlic", "salt", "water"],
+        "steps": "Boil tomatoes, blend with other ingredients, and simmer.",
+        "time": "20 minutes"
+    },
+    {
+        "name": "Grilled Cheese Sandwich",
+        "ingredients": ["bread", "cheese", "butter"],
+        "steps": "Butter bread, add cheese, and grill until golden brown.",
+        "time": "10 minutes"
+    }
+]
